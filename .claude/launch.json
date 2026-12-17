@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "4173"],
+      "port": 4173
+    },
+    {
+      "name": "stability-app",
+      "runtimeExecutable": "Rscript",
+      "runtimeArgs": ["-e", "setwd('private/stability-app'); shiny::runApp('.', port = 4174, launch.browser = FALSE)"],
+      "port": 4174
+    }
+  ]
+}

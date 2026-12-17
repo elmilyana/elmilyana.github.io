@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ilyana El Mendili — Statistician</title>
+  <meta name="description" content="Ilyana El Mendili, statistician in Geneva. I analyse quality data and build tools in R and Power BI that teams keep using.">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="fr" href="fr/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ───────── Header: two pill groups ───────── -->
+  <header class="topbar">
+    <nav class="pillbar" aria-label="Sections">
+      <a href="#top" class="is-muted">Ilyana</a>
+      <a href="#projects" data-nav="projects">Projects</a>
+      <a href="#experience" data-nav="experience">Experience</a>
+      <a href="#skills" data-nav="skills">Skills</a>
+      <a href="#about" data-nav="about">About</a>
+    </nav>
+    <nav class="pillbar" aria-label="Language and contact">
+      <a href="fr/" hreflang="fr" lang="fr" class="is-muted" title="Version française">FR</a>
+      <a href="#contact" data-nav="contact" class="is-on">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="page-glow" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+    <!-- ───────── Home ───────── -->
+    <section class="hero">
+      <div class="hero-blob" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <canvas class="hero-graph" aria-hidden="true"></canvas>
+      <div class="wrap grid hero-inner">
+        <div class="id-card id-who" data-reveal>
+          <img class="id-photo" src="assets/img/ilyana.jpg" alt="Portrait of Ilyana El Mendili" width="160" height="160">
+          <div class="id-name">
+              <h1>Ilyana El Mendili</h1>
+              <p>Statistician</p>
+            </div>
+          <p class="id-clock"><span>Geneva</span> <time data-clock>00:00:00</time></p>
+        </div>
+        <div class="id-card id-about" data-reveal style="--delay: 120ms">
+          <p class="id-bio">I’m a statistician based in Geneva. I analyse product quality data at a pharmaceutical company specialising in biosimilars, after a year with the humanitarian data of the IFRC. Mostly, I build tools in R and Power BI that colleagues keep using once I’ve handed them over.</p>
+          <div class="id-foot">
+            <div class="pills id-links">
+              <a class="pill pill-on" href="assets/cv/CV_Ilyana_ElMendili_EN.pdf" target="_blank" rel="noopener">CV (PDF) <span class="ico" aria-hidden="true">↗</span></a>
+              <a class="pill" href="https://www.linkedin.com/in/ilyana-el-mendili-231529194/" target="_blank" rel="noopener">LinkedIn <span class="ico" aria-hidden="true">↗</span></a>
+              <a class="pill" data-tip="Click to copy" href="mailto:ilyana.elmendili@gmail.com">E-mail <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="2"/><path d="M10.5 5.5V3.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg></span></a>
+            </div>
+            <p class="id-note">Available with one month’s notice</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Projects ───────── -->
+    <section id="projects" class="section">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>Projects</p>
+        <p class="hint" data-reveal>Pick a tool on the left to filter, or open a project.</p>
+      </div>
+      <div class="wrap grid">
+        <aside class="side">
+          <button class="filter-toggle" type="button" aria-expanded="false" aria-controls="filters"><span data-filter-label>Filter by tool</span><span class="filter-toggle-ico" aria-hidden="true"></span></button>
+          <div class="filter-panel" id="filters">
+          <div class="cards" data-stagger>
+            <div class="card filter-card">
+              <span class="label">Programming</span>
+              <ul>
+                <li><button type="button" data-skill="r">R</button></li>
+                <li><button type="button" data-skill="shiny">R Shiny</button></li>
+                <li><button type="button" data-skill="python">Python</button></li>
+                <li><button type="button" data-skill="sql">SQL</button></li>
+              </ul>
+            </div>
+            <div class="card filter-card">
+              <span class="label">BI and automation</span>
+              <ul>
+                <li><button type="button" data-skill="powerbi">Power BI</button></li>
+                <li><button type="button" data-skill="dax">DAX</button></li>
+                <li><button type="button" data-skill="powerquery">Power Query</button></li>
+                <li><button type="button" data-skill="powerautomate">Power Automate</button></li>
+                <li><button type="button" data-skill="powerapps">Power Apps</button></li>
+                <li><button type="button" data-skill="excel">Excel</button></li>
+              </ul>
+            </div>
+            <div class="card filter-card">
+              <span class="label">Methods</span>
+              <ul>
+                <li><button type="button" data-skill="regression">Regression</button></li>
+                <li><button type="button" data-skill="ts">Time series</button></li>
+                <li><button type="button" data-skill="pca">PCA</button></li>
+                <li><button type="button" data-skill="bayes">Bayesian statistics</button></li>
+                <li><button type="button" data-skill="ml">Machine learning</button></li>
+              </ul>
+            </div>
+          </div>
+          </div>
+        </aside>
+
+        <div class="main-col">
+          <div class="cards" data-projects>
+
+            <article class="card pcard" id="stability-app" data-skills="r shiny regression" data-reveal>
+              <button class="pcard-head" type="button" aria-expanded="false">
+                <span class="pcard-text">
+                  <span class="label">R Shiny app</span>
+                  <span class="pcard-title">Stability App</span>
+                  <span class="pcard-foot"><span class="pcard-meta">Demo on test data</span></span>
+                </span>
+                <span class="thumb"><img src="assets/img/stability-app.jpg" alt="Stability App screenshot" loading="lazy"><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body">
+                <dl class="steps">
+                  <div><dt>Context</dt><dd>Stability studies follow product quality for months, at several temperatures. Teams need a quick, consistent way to analyse them and report the results, without writing code.</dd></div>
+                  <div><dt>Method</dt><dd>Linear models of each quality attribute over time. Batch poolability is tested as in ICH Q1E, with a lack-of-fit check and a comparison with specification limits by region. A second mode compares stability before and after a process change.</dd></div>
+                  <div><dt>Result</dt><dd>Anyone can upload a filled Excel template and get a complete Word report, with graphs, tests and a written interpretation.</dd></div>
+                  <div><dt>Tools</dt><dd>R, Shiny, ggplot2, car, R Markdown.</dd></div>
+                </dl>
+                <div class="pills">
+                  <a class="pill pill-on" href="#" data-todo="App link (shinyapps.io)">Open the app <span class="ico" aria-hidden="true">↗</span></a>
+                  <a class="pill" href="projects/stability-app/data/stability_app_demo_stability.xlsx" download>Test data (Excel) <span class="ico" aria-hidden="true">↓</span></a>
+                  <a class="pill" href="projects/stability-app/data/stability_app_demo_comparability.xlsx" download>Comparability test data <span class="ico" aria-hidden="true">↓</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card pcard" id="fdrs-dashboard" data-skills="powerbi dax powerquery" data-reveal>
+              <button class="pcard-head" type="button" aria-expanded="false">
+                <span class="pcard-text">
+                  <span class="label">Power BI dashboard, IFRC</span>
+                  <span class="pcard-title">Interactive dashboard of FDRS data</span>
+                  <span class="pcard-foot"><span class="pcard-meta">191 National Societies, 30+ indicators</span></span>
+                </span>
+                <span class="thumb" data-video="assets/video/fdrs-dashboard.mp4"><img src="assets/video/fdrs-dashboard.jpg" alt="Video of the FDRS data dashboard" loading="lazy"><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body">
+                <dl class="steps">
+                  <div><dt>Context</dt><dd>Every year, the 191 National Societies report their data to the IFRC's Federation-wide Databank and Reporting System (FDRS). The data are public on data.ifrc.org.</dd></div>
+                  <div><dt>Dashboard</dt><dd>I designed a dashboard to explore more than 30 indicators: a world map by indicator and year, how each National Society's structure changes over time, people reached by type of activity, and income sources.</dd></div>
+                  <div><dt>Filters</dt><dd>Filters by year, region, country and strategic priority. A dedicated page breaks the data down by sex and age, and explains when figures are partial.</dd></div>
+                  <div><dt>Tools</dt><dd>Power BI, DAX, Power Query.</dd></div>
+                </dl>
+                <div class="pills">
+                  <a class="pill" href="https://data.ifrc.org/" target="_blank" rel="noopener">Data source <span class="ico" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card pcard" id="fdrs-tracking" data-skills="powerbi dax powerquery powerautomate" data-reveal>
+              <button class="pcard-head" type="button" aria-expanded="false">
+                <span class="pcard-text">
+                  <span class="label">Internal Power BI dashboard, IFRC</span>
+                  <span class="pcard-title">Tracking FDRS submissions</span>
+                  <span class="pcard-foot"><span class="pcard-meta">−40% manual checks</span></span>
+                </span>
+                <span class="thumb" data-video="assets/video/fdrs-tracking.mp4"><img src="assets/video/fdrs-tracking.jpg" alt="Video of the FDRS submission tracker" loading="lazy"><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body">
+                <dl class="steps">
+                  <div><dt>Context</dt><dd>During the annual collection, the team follows each National Society's submission, from the first contact to publication.</dd></div>
+                  <div><dt>Dashboard</dt><dd>A tracker shows where each country stands (not started, started, submitted, questions sent, validated, published), with views by country, on compliance and on data quality.</dd></div>
+                  <div><dt>Automation</dt><dd>Pending tasks are assigned automatically to each team member: contact a National Society that hasn't replied, or validate a document it sent. Exchanges are archived, so fewer follow-ups are missed.</dd></div>
+                  <div><dt>Checks</dt><dd>Power Query cleans and classifies the data. Each figure is compared with last year and with external sources such as World Bank population data. A Power Automate flow drafts an editable Word e-mail to send questions straight to the National Society.</dd></div>
+                  <div><dt>Result</dt><dd>40% less time spent on manual checks.</dd></div>
+                  <div><dt>Tools</dt><dd>Power BI, DAX, Power Query, Power Automate.</dd></div>
+                </dl>
+              </div>
+            </article>
+
+            <article class="card pcard" id="master-thesis" data-skills="r pca" data-reveal>
+              <button class="pcard-head" type="button" aria-expanded="false">
+                <span class="pcard-text">
+                  <span class="label">Master's thesis</span>
+                  <span class="pcard-title">Assessing PCA for phonetic data</span>
+                  <span class="pcard-foot"><span class="pcard-meta">University of Geneva, 2024</span></span>
+                </span>
+                <span class="thumb"><img src="assets/img/varimax.jpg" alt="" loading="lazy"><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body">
+                <dl class="steps">
+                  <div><dt>Question</dt><dd>With high-dimensional data, how many principal components should we keep, and which variables matter in each?</dd></div>
+                  <div><dt>Method</dt><dd>I evaluated the permutation method of Black et al. (2022) and tested Varimax rotation as an alternative, on simulations and on morphological data of New World wood warblers.</dd></div>
+                  <div><dt>Result</dt><dd>Varimax rotation was more stable in noisy conditions and easier to interpret. To choose the number of components, a cumulative variance threshold was the most reliable.</dd></div>
+                  <div><dt>Tools</dt><dd>R (tidyverse, psych, factoextra, mgcv). The code is in the appendix.</dd></div>
+                </dl>
+                <div class="pills">
+                  <a class="pill pill-on" href="assets/docs/ElMendili_Master_Thesis_Slides.pdf" target="_blank" rel="noopener">View the slides <span class="ico" aria-hidden="true">↗</span></a>
+                  <a class="pill" href="assets/docs/ElMendili_Master_Thesis_PCA.pdf" target="_blank" rel="noopener">Read the thesis (PDF) <span class="ico" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+          <div class="pills pills-stack">
+            <button class="pill" type="button" data-filter-clear hidden>Show all projects <span class="ico" aria-hidden="true">×</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Experience ───────── -->
+    <section id="experience" class="section">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>Experience</p>
+      </div>
+      <div class="wrap grid">
+        <aside class="side"></aside>
+        <div class="main-col">
+          <div class="cards" data-stagger>
+            <article class="card row-card" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Mar. 2026 – Present</span>
+                <span class="row-title">CMC Statistician</span>
+                <span class="row-foot"><span class="row-meta">Pharmaceutical company specialising in biosimilars, Nyon</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>I analyse data and write statistical reports used for product validation.</li><li>I build predictive models in R, with scripts that run the analysis and produce the report automatically.</li><li>I built an R Shiny app that lets non-specialists run standard statistical analyses themselves.</li><li>I built Power BI dashboards, a Power Apps app and a Copilot agent used every day by several teams.</li></ul></div>
+            </article>
+            <article class="card row-card" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Dec. 2024 – Dec. 2025</span>
+                <span class="row-title">Federation-wide Data Systems Analyst</span>
+                <span class="row-foot"><span class="row-meta">IFRC, Geneva</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>I validated and cleaned data from 191 National Societies, tracking down inconsistencies and gaps.</li><li>I helped define data standards, metadata, business rules and quality indicators.</li><li>I built and maintained automated ETL pipelines bringing together data from many sources.</li><li>I automated quality checks with Power Query (M) and Power Automate, cutting manual verification time by 40%.</li><li>I built dashboards to monitor data quality and support decisions.</li></ul></div>
+            </article>
+            <article class="card row-card" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Jan. 2025</span>
+                <span class="row-title">Master’s in Statistics</span>
+                <span class="row-foot"><span class="row-meta">University of Geneva</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>Exchange semester at the University of Ottawa, Canada (autumn 2024).</li><li>Coursework: statistical modelling, regression, experimental design, applied Bayesian statistics, linear models for dependent data, time series analysis, econometrics, multivariate analysis, machine learning.</li><li>Thesis on PCA for phonetic data, see Projects.</li></ul></div>
+            </article>
+            <article class="card row-card is-soft" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Jun. 2022</span>
+                <span class="row-title">Bachelor’s in Economics and Management</span>
+                <span class="row-foot"><span class="row-meta">University of Geneva</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>Major in Economics.</li></ul></div>
+            </article>
+            <article class="card row-card is-soft" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Jul. – Oct. 2021</span>
+                <span class="row-title">Project Coordinator, Sustainability Council</span>
+                <span class="row-foot"><span class="row-meta">Gaea21, Geneva</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>I coordinated the project team: weekly task allocation, follow-up and written weekly reports.</li><li>I did data mining, an economic impact matrix and a PESTEL analysis for sustainability projects.</li></ul></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Skills ───────── -->
+    <section id="skills" class="section">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>Skills</p>
+      </div>
+      <div class="wrap">
+        <div>
+          <div class="card skills-card" data-reveal>
+            <dl class="skills">
+              <div><dt>Analysis and programming</dt><dd>R, R Shiny, Python, SQL (basic), JMP</dd></div>
+              <div><dt>BI and automation</dt><dd>Power BI (DAX), Power Query (M), Power Apps, Power Automate, Tableau (basic), Excel</dd></div>
+              <div><dt>Statistical methods</dt><dd>Regression, experimental design, Bayesian statistics, time series, multivariate analysis and PCA, machine learning</dd></div>
+              <div><dt>Data quality</dt><dd>Validation, cleaning, harmonisation, standardisation, metadata, quality KPIs</dd></div>
+              <div><dt>Data management</dt><dd>ETL, multi-source integration, transformation, data structures, business rules</dd></div>
+              <div><dt>Reporting</dt><dd>Dashboards, KPI monitoring, data visualisation, statistical reports</dd></div>
+              <div><dt>Working with teams</dt><dd>Gathering requirements, cross-functional work, documentation, user support</dd></div>
+              <div><dt>Languages</dt><dd>French (native), English (fluent, Cambridge Advanced certificate), Spanish (beginner), German (beginner)</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── About ───────── -->
+    <section id="about" class="section">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>About</p>
+      </div>
+      <div class="wrap grid">
+        <aside class="side">
+          <figure class="photo-card" data-reveal>
+            <img src="assets/img/tree.jpg" alt="Pine tree in evening light" loading="lazy" width="800" height="1200">
+          </figure>
+        </aside>
+        <div class="main-col">
+          <div class="card text-card" data-reveal>
+            <span class="label">In a few words</span>
+            <div class="fold" data-fold>
+              <div class="fold-text">
+                <p>I came to statistics through economics: a Bachelor’s at the University of Geneva, then a Master’s in statistics, with an exchange semester in Ottawa. My thesis started from a question that sounds simple: when data have many variables, how many principal components should you keep?</p>
+                <p>At the IFRC, I spent a year with the data that 191 National Societies send in every year. Much of the work happened behind the scenes: comparing figures with the year before, chasing missing documents, writing to a country when something didn’t add up. I automated what I could, and built the dashboards the team used to follow the collection.</p>
+                <p>Today I’m a CMC statistician in the pharmaceutical industry. I analyse product quality data, write the statistical reports, and build tools in R so that colleagues who aren’t statisticians can run the standard analyses themselves.</p>
+                <p>What I like best is building something people keep using long after I’ve handed it over.</p>
+              </div>
+              <button class="pill fold-btn" type="button" aria-expanded="false">Read more</button>
+            </div>
+            <span class="label path-label">My path</span>
+            <ol class="path" data-stagger><li>Economics</li><li>Statistics</li><li>Humanitarian</li><li>Industry</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Contact ───────── -->
+    <section id="contact" class="section section-last">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>Contact</p>
+      </div>
+      <div class="wrap">
+        <div class="impact" data-reveal>
+          <div class="impact-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="impact-inner">
+            <div class="stat"><strong>1 month</strong><span>notice</span></div>
+            <div class="contact-box">
+              <span class="label">Write to me</span>
+              <p class="contact-mail">ilyana.elmendili@gmail.com</p>
+              <div class="pills">
+                <a class="pill pill-dark" data-tip="Click to copy" href="mailto:ilyana.elmendili@gmail.com">Copy e-mail <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="2"/><path d="M10.5 5.5V3.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg></span></a>
+                <a class="pill" href="https://www.linkedin.com/in/ilyana-el-mendili-231529194/" target="_blank" rel="noopener">LinkedIn <span class="ico" aria-hidden="true">↗</span></a>
+              </div>
+              <div class="pills">
+                <a class="pill" href="assets/cv/CV_Ilyana_ElMendili_EN.pdf" target="_blank" rel="noopener">CV in English <span class="ico" aria-hidden="true">↗</span></a>
+                <a class="pill" href="assets/cv/CV_Ilyana_ElMendili_FR.pdf" target="_blank" rel="noopener" lang="fr">CV en français <span class="ico" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="wrap foot"><span>© 2026 Ilyana El Mendili</span><span>Tree photo: Jamie Kettle on Unsplash</span></footer>
+    </section>
+
+  </main>
+
+  <button class="todo-toggle" type="button" aria-pressed="true">To do: <b data-todo-count>0</b></button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

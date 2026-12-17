@@ -1,0 +1,14 @@
+# Fichiers de travail à ne jamais publier sur le site
+*.docx
+Capture*.png
+.build/
+notes/
+.claude/*
+!.claude/launch.json
+.DS_Store
+
+# Application R Shiny nettoyée : code de travail, pas publié sur le site
+private/
+
+# Guide de passation, personnel
+POUR-ILYANA.md

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ilyana El Mendili — Statisticienne</title>
+  <meta name="description" content="Ilyana El Mendili, statisticienne à Genève. J’analyse des données de qualité et je construis des outils en R et Power BI que les équipes continuent d’utiliser.">
+  <link rel="alternate" hreflang="en" href="../">
+  <link rel="alternate" hreflang="fr" href="./">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- ───────── En-tête : deux groupes de pastilles ───────── -->
+  <header class="topbar">
+    <nav class="pillbar" aria-label="Sections">
+      <a href="#top" class="is-muted">Ilyana</a>
+      <a href="#projects" data-nav="projects">Projets</a>
+      <a href="#experience" data-nav="experience">Parcours</a>
+      <a href="#skills" data-nav="skills">Compétences</a>
+      <a href="#about" data-nav="about">À propos</a>
+    </nav>
+    <nav class="pillbar" aria-label="Langue et contact">
+      <a href="../" hreflang="en" lang="en" class="is-muted" title="English version">EN</a>
+      <a href="#contact" data-nav="contact" class="is-on">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="page-glow" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+    <!-- ───────── Accueil ───────── -->
+    <section class="hero">
+      <div class="hero-blob" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <canvas class="hero-graph" aria-hidden="true"></canvas>
+      <div class="wrap grid hero-inner">
+        <div class="id-card id-who" data-reveal>
+          <img class="id-photo" src="../assets/img/ilyana.jpg" alt="Portrait d’Ilyana El Mendili" width="160" height="160">
+          <div class="id-name">
+              <h1>Ilyana El Mendili</h1>
+              <p>Statisticienne</p>
+            </div>
+          <p class="id-clock"><span>Genève</span> <time data-clock>00:00:00</time></p>
+        </div>
+        <div class="id-card id-about" data-reveal style="--delay: 120ms">
+          <p class="id-bio">Je suis statisticienne à Genève. J’analyse des données de qualité dans une entreprise pharmaceutique spécialisée dans les biosimilaires, après un an passé avec les données humanitaires de la FICR. Surtout, je construis des outils en R et Power BI que mes collègues continuent d’utiliser une fois que je les leur ai confiés.</p>
+          <div class="id-foot">
+            <div class="pills id-links">
+              <a class="pill pill-on" href="../assets/cv/CV_Ilyana_ElMendili_FR.pdf" target="_blank" rel="noopener">CV (PDF) <span class="ico" aria-hidden="true">↗</span></a>
+              <a class="pill" href="https://www.linkedin.com/in/ilyana-el-mendili-231529194/" target="_blank" rel="noopener">LinkedIn <span class="ico" aria-hidden="true">↗</span></a>
+              <a class="pill" data-tip="Cliquer pour copier" href="mailto:ilyana.elmendili@gmail.com">E-mail <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="2"/><path d="M10.5 5.5V3.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg></span></a>
+            </div>
+            <p class="id-note">Disponible avec un mois de préavis</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Projets ───────── -->
+    <section id="projects" class="section">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>Projets</p>
+        <p class="hint" data-reveal>Choisissez un outil à gauche pour filtrer, ou ouvrez un projet.</p>
+      </div>
+      <div class="wrap grid">
+        <aside class="side">
+          <button class="filter-toggle" type="button" aria-expanded="false" aria-controls="filters"><span data-filter-label>Filtrer par outil</span><span class="filter-toggle-ico" aria-hidden="true"></span></button>
+          <div class="filter-panel" id="filters">
+          <div class="cards" data-stagger>
+            <div class="card filter-card">
+              <span class="label">Programmation</span>
+              <ul>
+                <li><button type="button" data-skill="r">R</button></li>
+                <li><button type="button" data-skill="shiny">R Shiny</button></li>
+                <li><button type="button" data-skill="python">Python</button></li>
+                <li><button type="button" data-skill="sql">SQL</button></li>
+              </ul>
+            </div>
+            <div class="card filter-card">
+              <span class="label">BI et automatisation</span>
+              <ul>
+                <li><button type="button" data-skill="powerbi">Power BI</button></li>
+                <li><button type="button" data-skill="dax">DAX</button></li>
+                <li><button type="button" data-skill="powerquery">Power Query</button></li>
+                <li><button type="button" data-skill="powerautomate">Power Automate</button></li>
+                <li><button type="button" data-skill="powerapps">Power Apps</button></li>
+                <li><button type="button" data-skill="excel">Excel</button></li>
+              </ul>
+            </div>
+            <div class="card filter-card">
+              <span class="label">Méthodes</span>
+              <ul>
+                <li><button type="button" data-skill="regression">Régression</button></li>
+                <li><button type="button" data-skill="ts">Séries temporelles</button></li>
+                <li><button type="button" data-skill="pca">ACP</button></li>
+                <li><button type="button" data-skill="bayes">Statistique bayésienne</button></li>
+                <li><button type="button" data-skill="ml">Machine learning</button></li>
+              </ul>
+            </div>
+          </div>
+          </div>
+        </aside>
+
+        <div class="main-col">
+          <div class="cards" data-projects>
+
+            <article class="card pcard" id="stability-app" data-skills="r shiny regression" data-reveal>
+              <button class="pcard-head" type="button" aria-expanded="false">
+                <span class="pcard-text">
+                  <span class="label">Application R Shiny</span>
+                  <span class="pcard-title">Stability App</span>
+                  <span class="pcard-foot"><span class="pcard-meta">Démo sur données de test</span></span>
+                </span>
+                <span class="thumb"><img src="../assets/img/stability-app.jpg" alt="Capture de Stability App" loading="lazy"><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body">
+                <dl class="steps">
+                  <div><dt>Contexte</dt><dd>Les études de stabilité suivent la qualité d'un produit pendant des mois, à plusieurs températures. Les équipes ont besoin d'un moyen rapide et homogène de les analyser et d'en rendre compte, sans écrire de code.</dd></div>
+                  <div><dt>Méthode</dt><dd>Modèles linéaires de chaque attribut qualité dans le temps. Le regroupement des lots est testé selon ICH Q1E, avec un test d'ajustement et une comparaison aux limites de spécification par région. Un second mode compare la stabilité avant et après un changement de procédé.</dd></div>
+                  <div><dt>Résultat</dt><dd>N'importe qui peut charger un modèle Excel rempli et obtenir un rapport Word complet, avec graphiques, tests et interprétation rédigée.</dd></div>
+                  <div><dt>Outils</dt><dd>R, Shiny, ggplot2, car, R Markdown.</dd></div>
+                </dl>
+                <div class="pills">
+                  <a class="pill pill-on" href="#" data-todo="Lien de l'application (shinyapps.io)">Ouvrir l'application <span class="ico" aria-hidden="true">↗</span></a>
+                  <a class="pill" href="../projects/stability-app/data/stability_app_demo_stability.xlsx" download>Données de test (Excel) <span class="ico" aria-hidden="true">↓</span></a>
+                  <a class="pill" href="../projects/stability-app/data/stability_app_demo_comparability.xlsx" download>Données de comparabilité <span class="ico" aria-hidden="true">↓</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card pcard" id="fdrs-dashboard" data-skills="powerbi dax powerquery" data-reveal>
+              <button class="pcard-head" type="button" aria-expanded="false">
+                <span class="pcard-text">
+                  <span class="label">Tableau de bord Power BI, FICR</span>
+                  <span class="pcard-title">Tableau de bord interactif des données FDRS</span>
+                  <span class="pcard-foot"><span class="pcard-meta">191 Sociétés nationales, 30+ indicateurs</span></span>
+                </span>
+                <span class="thumb" data-video="../assets/video/fdrs-dashboard.mp4"><img src="../assets/video/fdrs-dashboard.jpg" alt="Vidéo du tableau de bord des données FDRS" loading="lazy"><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body">
+                <dl class="steps">
+                  <div><dt>Contexte</dt><dd>Chaque année, les 191 Sociétés nationales transmettent leurs données au système de collecte de la FICR (FDRS). Ces données sont publiques sur data.ifrc.org.</dd></div>
+                  <div><dt>Tableau de bord</dt><dd>J'ai conçu un tableau de bord pour explorer plus de 30 indicateurs : une carte du monde par indicateur et par année, l'évolution de la structure de chaque Société nationale, les personnes touchées par type d'activité et les sources de revenus.</dd></div>
+                  <div><dt>Filtres</dt><dd>Filtres par année, région, pays et priorité stratégique. Une page dédiée ventile les données par sexe et par âge, et explique quand les chiffres sont partiels.</dd></div>
+                  <div><dt>Outils</dt><dd>Power BI, DAX, Power Query.</dd></div>
+                </dl>
+                <div class="pills">
+                  <a class="pill" href="https://data.ifrc.org/" target="_blank" rel="noopener">Source des données <span class="ico" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card pcard" id="fdrs-tracking" data-skills="powerbi dax powerquery powerautomate" data-reveal>
+              <button class="pcard-head" type="button" aria-expanded="false">
+                <span class="pcard-text">
+                  <span class="label">Tableau de bord Power BI interne, FICR</span>
+                  <span class="pcard-title">Suivre les soumissions FDRS</span>
+                  <span class="pcard-foot"><span class="pcard-meta">−40&nbsp;% de vérifications manuelles</span></span>
+                </span>
+                <span class="thumb" data-video="../assets/video/fdrs-tracking.mp4"><img src="../assets/video/fdrs-tracking.jpg" alt="Vidéo du suivi des soumissions FDRS" loading="lazy"><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body">
+                <dl class="steps">
+                  <div><dt>Contexte</dt><dd>Pendant la collecte annuelle, l'équipe suit la soumission de chaque Société nationale, du premier contact à la publication.</dd></div>
+                  <div><dt>Tableau de bord</dt><dd>Un suivi montre où en est chaque pays (pas commencé, commencé, soumis, questions envoyées, validé, publié), avec des vues par pays, sur la conformité et sur la qualité des données.</dd></div>
+                  <div><dt>Automatisation</dt><dd>Les tâches en attente sont attribuées automatiquement à chaque membre de l'équipe : relancer une Société nationale qui n'a pas répondu, ou valider un document reçu. Les échanges sont archivés, ce qui limite les oublis.</dd></div>
+                  <div><dt>Contrôles</dt><dd>Power Query nettoie et classe les données. Chaque chiffre est comparé à celui de l'année précédente et à des sources externes, comme la population de la Banque mondiale. Un flux Power Automate prépare un e-mail Word modifiable pour poser les questions directement à la Société nationale.</dd></div>
+                  <div><dt>Résultat</dt><dd>−40&nbsp;% de temps de vérification manuelle.</dd></div>
+                  <div><dt>Outils</dt><dd>Power BI, DAX, Power Query, Power Automate.</dd></div>
+                </dl>
+              </div>
+            </article>
+
+            <article class="card pcard" id="master-thesis" data-skills="r pca" data-reveal>
+              <button class="pcard-head" type="button" aria-expanded="false">
+                <span class="pcard-text">
+                  <span class="label">Mémoire de master</span>
+                  <span class="pcard-title">L'ACP pour des données phonétiques</span>
+                  <span class="pcard-foot"><span class="pcard-meta">Université de Genève, 2024</span></span>
+                </span>
+                <span class="thumb"><img src="../assets/img/varimax.jpg" alt="" loading="lazy"><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body">
+                <dl class="steps">
+                  <div><dt>Question</dt><dd>Avec des données de grande dimension, combien de composantes principales garder, et quelles variables comptent dans chacune ?</dd></div>
+                  <div><dt>Méthode</dt><dd>J'ai évalué la méthode par permutation de Black et al. (2022) et testé la rotation Varimax comme alternative, sur des simulations et sur des données morphologiques de parulines du Nouveau Monde.</dd></div>
+                  <div><dt>Résultat</dt><dd>La rotation Varimax s'est montrée plus stable face au bruit et plus facile à interpréter. Pour choisir le nombre de composantes, le seuil de variance cumulée était le plus fiable.</dd></div>
+                  <div><dt>Outils</dt><dd>R (tidyverse, psych, factoextra, mgcv). Le code est en annexe du mémoire.</dd></div>
+                </dl>
+                <div class="pills">
+                  <a class="pill pill-on" href="../assets/docs/ElMendili_Master_Thesis_Slides.pdf" target="_blank" rel="noopener">Voir la présentation <span class="ico" aria-hidden="true">↗</span></a>
+                  <a class="pill" href="../assets/docs/ElMendili_Master_Thesis_PCA.pdf" target="_blank" rel="noopener">Lire le mémoire (PDF, en anglais) <span class="ico" aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+          <div class="pills pills-stack">
+            <button class="pill" type="button" data-filter-clear hidden>Afficher tous les projets <span class="ico" aria-hidden="true">×</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Parcours ───────── -->
+    <section id="experience" class="section">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>Parcours</p>
+      </div>
+      <div class="wrap grid">
+        <aside class="side"></aside>
+        <div class="main-col">
+          <div class="cards" data-stagger>
+            <article class="card row-card" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Mars 2026 – Aujourd'hui</span>
+                <span class="row-title">Statisticienne CMC</span>
+                <span class="row-foot"><span class="row-meta">Entreprise pharmaceutique spécialisée dans les biosimilaires, Nyon</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>J'analyse des données et je rédige des rapports statistiques pour la validation des produits.</li><li>Je développe des modèles prédictifs en R, avec des scripts qui produisent automatiquement l'analyse et le rapport.</li><li>J'ai créé une application R Shiny qui permet à des non-spécialistes de faire eux-mêmes des analyses statistiques.</li><li>J'ai créé des tableaux de bord Power BI, une application Power Apps et un agent Copilot utilisés chaque jour par plusieurs équipes.</li></ul></div>
+            </article>
+            <article class="card row-card" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Déc. 2024 – Déc. 2025</span>
+                <span class="row-title">Analyste – Systèmes de données de la Fédération</span>
+                <span class="row-foot"><span class="row-meta">FICR, Genève</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>J'ai validé et nettoyé les données de 191 Sociétés nationales, en repérant les incohérences et les données manquantes.</li><li>J'ai participé à la définition des standards de données, des métadonnées, des règles métier et des indicateurs de qualité.</li><li>J'ai créé et maintenu des pipelines ETL automatisés qui réunissent des données de nombreuses sources.</li><li>J'ai automatisé les contrôles qualité avec Power Query (M) et Power Automate : −40 % de temps de vérification manuelle.</li><li>J'ai créé des tableaux de bord pour suivre la qualité des données et aider à la décision.</li></ul></div>
+            </article>
+            <article class="card row-card" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Janv. 2025</span>
+                <span class="row-title">Master en statistique</span>
+                <span class="row-foot"><span class="row-meta">Université de Genève</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>Semestre d'échange à l'Université d'Ottawa, Canada (automne 2024).</li><li>Cours : modélisation statistique, régression, plans d'expériences, statistique bayésienne appliquée, séries temporelles, analyse multivariée, machine learning.</li><li>Mémoire sur l'ACP pour des données phonétiques, voir Projets.</li></ul></div>
+            </article>
+            <article class="card row-card is-soft" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Juin 2022</span>
+                <span class="row-title">Bachelor en économie et management</span>
+                <span class="row-foot"><span class="row-meta">Université de Genève</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>Orientation économie.</li></ul></div>
+            </article>
+            <article class="card row-card is-soft" data-expand>
+              <button class="row-head" type="button" aria-expanded="false">
+                <span class="label">Juil. – Oct. 2021</span>
+                <span class="row-title">Coordinatrice de projet – Sustainability Council</span>
+                <span class="row-foot"><span class="row-meta">Gaea21, Genève</span><span class="more" aria-hidden="true"></span></span>
+              </button>
+              <div class="pcard-body"><ul class="row-list"><li>J'ai coordonné l'équipe projet : répartition hebdomadaire des tâches, suivi de l'avancement et comptes rendus écrits.</li><li>J'ai réalisé des analyses de data mining, une matrice d'impacts économiques et une analyse PESTEL pour des projets de durabilité.</li></ul></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Skills ───────── -->
+    <section id="skills" class="section">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>Compétences</p>
+      </div>
+      <div class="wrap">
+        <div>
+          <div class="card skills-card" data-reveal>
+            <dl class="skills">
+              <div><dt>Analyse et programmation</dt><dd>R, R Shiny, Python, SQL (bases), JMP</dd></div>
+              <div><dt>BI et automatisation</dt><dd>Power BI (DAX), Power Query (M), Power Apps, Power Automate, Tableau (bases), Excel</dd></div>
+              <div><dt>Méthodes statistiques</dt><dd>Régression, plans d’expériences, statistique bayésienne, séries temporelles, analyse multivariée et ACP, machine learning</dd></div>
+              <div><dt>Qualité des données</dt><dd>Validation, nettoyage, harmonisation, standardisation, métadonnées, KPI qualité</dd></div>
+              <div><dt>Gestion des données</dt><dd>ETL, intégration multi-sources, transformation, structures de données, règles métier</dd></div>
+              <div><dt>Reporting</dt><dd>Tableaux de bord, suivi de KPI, visualisation de données, rapports statistiques</dd></div>
+              <div><dt>Travail en équipe</dt><dd>Recueil des besoins, collaboration transverse, documentation, support utilisateurs</dd></div>
+              <div><dt>Langues</dt><dd>Français (langue maternelle), anglais (courant, Cambridge Advanced Certificate), espagnol (débutant), allemand (débutant)</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── À propos ───────── -->
+    <section id="about" class="section">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>À propos</p>
+      </div>
+      <div class="wrap grid">
+        <aside class="side">
+          <figure class="photo-card" data-reveal>
+            <img src="../assets/img/tree.jpg" alt="Pin dans la lumière du soir" loading="lazy" width="800" height="1200">
+          </figure>
+        </aside>
+        <div class="main-col">
+          <div class="card text-card" data-reveal>
+            <span class="label">En quelques mots</span>
+            <div class="fold" data-fold>
+              <div class="fold-text">
+                <p>Je suis arrivée à la statistique par l’économie&nbsp;: un Bachelor à l’Université de Genève, puis un Master en statistique, avec un semestre d’échange à Ottawa. Mon mémoire partait d’une question qui a l’air simple&nbsp;: quand les données ont beaucoup de variables, combien de composantes principales faut-il garder&nbsp;?</p>
+                <p>À la FICR, j’ai passé un an avec les données que les 191 Sociétés nationales envoient chaque année. Une grande partie du travail se faisait en coulisses&nbsp;: comparer les chiffres à ceux de l’année précédente, relancer pour les documents manquants, écrire à un pays quand quelque chose ne collait pas. J’ai automatisé ce que je pouvais, et construit les tableaux de bord avec lesquels l’équipe suivait la collecte.</p>
+                <p>Aujourd’hui, je suis statisticienne CMC dans l’industrie pharmaceutique. J’analyse des données de qualité des produits, je rédige les rapports statistiques et je crée des outils en R pour que des collègues non statisticiens puissent lancer eux-mêmes les analyses courantes.</p>
+                <p>Ce que je préfère, c’est construire quelque chose que les gens continuent d’utiliser longtemps après que je le leur ai confié.</p>
+              </div>
+              <button class="pill fold-btn" type="button" aria-expanded="false">Lire la suite</button>
+            </div>
+            <span class="label path-label">Mon chemin</span>
+            <ol class="path" data-stagger><li>Économie</li><li>Statistique</li><li>Humanitaire</li><li>Industrie</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Contact ───────── -->
+    <section id="contact" class="section section-last">
+      <div class="wrap grid head">
+        <p class="kicker" data-reveal>Contact</p>
+      </div>
+      <div class="wrap">
+        <div class="impact" data-reveal>
+          <div class="impact-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="impact-inner">
+            <div class="stat"><strong>1 mois</strong><span>de préavis</span></div>
+            <div class="contact-box">
+              <span class="label">Écrivez-moi</span>
+              <p class="contact-mail">ilyana.elmendili@gmail.com</p>
+              <div class="pills">
+                <a class="pill pill-dark" data-tip="Cliquer pour copier" href="mailto:ilyana.elmendili@gmail.com">Copier l'e-mail <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="2"/><path d="M10.5 5.5V3.5a1.5 1.5 0 0 0-1.5-1.5H3.5A1.5 1.5 0 0 0 2 3.5V9a1.5 1.5 0 0 0 1.5 1.5h2"/></svg></span></a>
+                <a class="pill" href="https://www.linkedin.com/in/ilyana-el-mendili-231529194/" target="_blank" rel="noopener">LinkedIn <span class="ico" aria-hidden="true">↗</span></a>
+              </div>
+              <div class="pills">
+                <a class="pill" href="../assets/cv/CV_Ilyana_ElMendili_FR.pdf" target="_blank" rel="noopener">CV en français <span class="ico" aria-hidden="true">↗</span></a>
+                <a class="pill" href="../assets/cv/CV_Ilyana_ElMendili_EN.pdf" target="_blank" rel="noopener" lang="en">CV in English <span class="ico" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="wrap foot"><span>© 2026 Ilyana El Mendili</span><span>Photo de l'arbre : Jamie Kettle sur Unsplash</span></footer>
+    </section>
+
+  </main>
+
+  <button class="todo-toggle" type="button" aria-pressed="true">À fournir : <b data-todo-count>0</b></button>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
