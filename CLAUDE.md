@@ -1,6 +1,6 @@
 # Site portfolio d'Ilyana El Mendili
 
-Site personnel d'Ilyana El Mendili, statisticienne à Genève. Il est statique (HTML, CSS et JavaScript, sans framework ni étape de build) et hébergé gratuitement sur GitHub Pages, à l'adresse https://ilyana-elmendili.github.io.
+Site personnel d'Ilyana El Mendili, statisticienne à Genève. Il est statique (HTML, CSS et JavaScript, sans framework ni étape de build) et hébergé gratuitement sur GitHub Pages, à l'adresse https://elmilyana.github.io (le dépôt GitHub est sur le compte `elmilyana`).
 
 - Anglais par défaut : `index.html`.
 - Français : `fr/index.html`.
@@ -116,6 +116,6 @@ En fond de page, des touches de dégradé (`.page-glow`) défilent plus lentemen
 
 ## Publier
 
-- La branche `main` du dépôt `ilyana-elmendili.github.io` est servie par GitHub Pages.
+- La branche `main` du dépôt `elmilyana.github.io` est servie par GitHub Pages.
 - Publier, c'est : `git add -A`, `git commit -m "…"`, `git push`. Le site se met à jour en une à deux minutes.
 - Avant chaque commit, lire `git status` pour s'assurer qu'aucun fichier privé n'est ajouté.
